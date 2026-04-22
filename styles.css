@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: white;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.sidebar {
+  width: 260px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 20px;
+}
+
+.sidebar button {
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #00f5ff;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.sidebar button:hover {
+  transform: scale(1.08);
+  background: #22d3ee;
+}
+
+.main {
+  flex: 1;
+  padding: 40px;
+}
+
+.video-card {
+  background: rgba(255,255,255,0.06);
+  border-radius: 20px;
+  padding: 20px;
+  backdrop-filter: blur(25px);
+}
+
+video {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.analytics {
+  margin-top: 30px;
+  display: flex;
+  gap: 25px;
+}
+
+.card {
+  flex: 1;
+  background: rgba(255,255,255,0.08);
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
